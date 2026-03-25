@@ -1,0 +1,29 @@
+# Global Ignores
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.local
+.venv
+venv/
+.vscode/
+.idea/
+.DS_Store
+
+# Blockchain / Foundry
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+*.keystore
+
+# Backups y archivos grandes
+*.tar.gz
+*.zip
+*.bak
+
+# Claude Code — configuración local (permisos personales, no compartir)
+.claude/settings.local.json
+
+# Archivos de media / transcripciones
+*.vtt
+*.srt
